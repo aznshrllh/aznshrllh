@@ -14,7 +14,7 @@
 
 ## 💫 A Glimpse into My Journey
 
-- 🔭 I’m currently working on [**Goodtalenta**](https://goodtalenta.com) _HR Based project_ <br><br>
+- 🔭 I’m currently working on [**Goodtalenta**](https://goodtalenta.com) _HR Based project, Recruitment Management System_ <br><br>
 - 🌱 I’m currently deepening **NextJS, TypeScript, and Tailwind**<br><br>
 - 💬 Ask me about **Anything!**<br><br>
 - ⚡ Fun fact **A programmer, sometimes a Barista**
